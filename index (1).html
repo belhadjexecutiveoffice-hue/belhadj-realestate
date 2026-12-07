@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>المنستير العقارية | Belhadj Real Estate - عقارات الساحل التونسي</title>
+<meta name="description" content="بيع وشراء وتسيير العقارات في المنستير وسوسة والمهدية، مع تدقيق قانوني للرسم العقاري قبل كل صفقة." />
+<meta property="og:title" content="المنستير العقارية | Belhadj Real Estate" />
+<meta property="og:description" content="عقارات الساحل التونسي بتدقيق قانوني وأسعار معلنة." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#0B1F3A',light:'#14335C',dark:'#071426'},gold:{DEFAULT:'#C59B27',light:'#DFB642',dark:'#8F6F12'},sand:'#F8F9FA',slatebody:'#334155'},fontFamily:{heading:['Cairo','sans-serif'],body:['Tajawal','sans-serif']},boxShadow:{luxury:'0 12px 35px -6px rgba(11,31,58,.08)'}}}};
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"المنستير العقارية - Belhadj Real Estate","telephone":"+21697568283","email":"belhadj.executive.office@gmail.com","areaServed":["المنستير","سوسة","المهدية"],"address":{"@type":"PostalAddress","addressLocality":"المنستير","addressCountry":"TN"}}
+</script>
+<style>
+html,body{max-width:100%;overflow-x:hidden;font-family:'Tajawal',sans-serif;background:#F8F9FA;color:#334155;line-height:1.75}
+h1,h2,h3,h4,.font-heading{font-family:'Cairo',sans-serif}
+.hero{background:linear-gradient(125deg,#071426 0%,#0B1F3A 60%,#14335C 100%)}
+:focus-visible{outline:3px solid #C59B27;outline-offset:2px}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card-in{animation:up .4s ease both}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(16,185,129,.6)}70%{box-shadow:0 0 0 14px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+.pulse{animation:ring 2.5s infinite}
+@media (prefers-reduced-motion:reduce){.card-in,.pulse{animation:none}html{scroll-behavior:auto}}
+.fld{width:100%;padding:.7rem 1rem;border-radius:.75rem;background:#fff;border:1px solid #cbd5e1;color:#0B1F3A;font-size:.9rem}
+.fld:focus{border-color:#0B1F3A}
+.fld.bad{border-color:#dc2626}
+.err{color:#b91c1c;font-size:.75rem;font-weight:700;margin-top:.3rem}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-20">
+  <a href="#home" class="flex items-center gap-3">
+   <span class="w-11 h-11 rounded-2xl bg-navy text-gold flex items-center justify-center"><i class="fa-solid fa-landmark text-xl"></i></span>
+   <span class="flex flex-col"><span class="font-heading font-extrabold text-lg text-navy leading-tight">المنستير العقارية</span><span class="text-[11px] font-semibold text-gold-dark">Belhadj Real Estate</span></span>
+  </a>
+  <nav aria-label="التنقل الرئيسي" class="hidden lg:flex gap-7 font-heading font-bold text-sm text-navy">
+   <a href="#advantages" class="hover:text-gold-dark">لماذا نحن</a><a href="#showcase" class="hover:text-gold-dark">العروض والخدمات</a><a href="#calculator" class="hover:text-gold-dark">الحاسبة</a><a href="#process" class="hover:text-gold-dark">كيف نعمل</a><a href="#contact" class="hover:text-gold-dark">تواصل معنا</a>
+  </nav>
+  <div class="flex items-center gap-2">
+   <a id="nav-wa" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-heading font-bold text-sm px-4 py-2.5 rounded-xl"><i class="fa-brands fa-whatsapp"></i><span>واتساب</span></a>
+   <button id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="فتح القائمة" class="lg:hidden p-2.5 rounded-xl text-navy border border-slate-200"><i class="fa-solid fa-bars text-xl"></i></button>
+  </div>
+ </div>
+ <div id="drawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1">
+  <a class="dl block px-4 py-3 rounded-xl font-heading font-bold text-navy hover:bg-sand" href="#advantages">لماذا نحن</a>
+  <a class="dl block px-4 py-3 rounded-xl font-heading font-bold text-navy hover:bg-sand" href="#showcase">العروض والخدمات</a>
+  <a class="dl block px-4 py-3 rounded-xl font-heading font-bold text-navy hover:bg-sand" href="#calculator">الحاسبة</a>
+  <a class="dl block px-4 py-3 rounded-xl font-heading font-bold text-navy hover:bg-sand" href="#process">كيف نعمل</a>
+  <a class="dl block px-4 py-3 rounded-xl font-heading font-bold text-navy hover:bg-sand" href="#contact">تواصل معنا</a>
+ </div>
+</header>
+
+<main>
+<section id="home" class="hero text-white">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+  <div class="max-w-3xl">
+   <p class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-6 text-sm font-heading font-semibold text-gold-light"><i class="fa-solid fa-compass"></i> نغطي المنستير وسوسة والمهدية</p>
+   <h1 class="font-heading font-black text-3xl sm:text-4xl lg:text-5xl leading-snug mb-6">اشترِ عقارك في الساحل التونسي بعد أن نتحقق من وضعه القانوني</h1>
+   <p class="text-lg text-slate-200 mb-9 max-w-2xl">شقق وفيلات وأراضٍ بأسعار معلنة، ونفحص الرسم العقاري والرهون قبل أن تدفع أي مبلغ. نرافق المقيمين بالخارج عن بعد حتى توقيع العقد.</p>
+   <div class="flex flex-col sm:flex-row gap-4">
+    <a href="#showcase" class="inline-flex items-center justify-center gap-3 bg-gold hover:bg-gold-light text-navy font-heading font-extrabold px-8 py-4 rounded-2xl"><i class="fa-solid fa-building-circle-check"></i> تصفح العروض</a>
+    <a href="#contact" class="inline-flex items-center justify-center gap-3 border border-white/40 hover:bg-white/10 text-white font-heading font-bold px-8 py-4 rounded-2xl"><i class="fa-regular fa-calendar-check text-gold"></i> احجز استشارة</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="advantages" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-navy text-center mb-10">ما نلتزم به في كل صفقة</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+   <div class="bg-sand rounded-3xl p-7 border border-slate-200 shadow-luxury"><i class="fa-solid fa-stamp text-2xl text-gold-dark mb-4"></i><h3 class="font-heading font-extrabold text-lg text-navy mb-2">تدقيق الرسم العقاري</h3><p class="text-sm leading-relaxed">نطلب شهادة الملكية ونتأكد من خلو العقار من الرهون والعقل قبل أي دفعة.</p></div>
+   <div class="bg-sand rounded-3xl p-7 border border-slate-200 shadow-luxury"><i class="fa-solid fa-location-crosshairs text-2xl text-gold-dark mb-4"></i><h3 class="font-heading font-extrabold text-lg text-navy mb-2">مواقع مختارة</h3><p class="text-sm leading-relaxed">عقارات قرب الشاطئ والقطب الجامعي والخدمات، في المنستير وسوسة والمهدية.</p></div>
+   <div class="bg-sand rounded-3xl p-7 border border-slate-200 shadow-luxury"><i class="fa-solid fa-hand-holding-dollar text-2xl text-gold-dark mb-4"></i><h3 class="font-heading font-extrabold text-lg text-navy mb-2">أسعار وعمولة معلنة</h3><p class="text-sm leading-relaxed">تعرف السعر والعمولة منذ البداية، ونقدّم دراسة جدوى قبل أي استثمار كرائي. العوائد تقديرية وليست مضمونة.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="showcase" class="py-16 sm:py-20 bg-sand">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-navy mb-6">العروض والخدمات</h2>
+  <div id="tabs" role="group" aria-label="تصفية العروض" class="flex flex-wrap gap-2 mb-5"></div>
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 text-sm">
+   <p id="counter" class="font-semibold" aria-live="polite"></p>
+   <div class="flex gap-2">
+    <input id="q" type="search" placeholder="ابحث: مارينا، سقانص، S+3..." aria-label="بحث" class="fld sm:w-64" />
+    <select id="sort" aria-label="الترتيب" class="fld w-auto"><option value="d">الترتيب الافتراضي</option><option value="a">السعر: الأقل أولاً</option><option value="z">السعر: الأعلى أولاً</option></select>
+   </div>
+  </div>
+  <div id="grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+ </div>
+</section>
+
+<section id="calculator" class="py-14 bg-white border-b border-slate-200">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="bg-sand rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-luxury grid lg:grid-cols-12 gap-8 items-center">
+   <div class="lg:col-span-5">
+    <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-navy mb-3">قدّر قسطك الشهري</h2>
+    <p class="text-sm leading-relaxed">أرقام استرشادية فقط. الفائدة وشروط القرض يحددها البنك، ومصاريف التسجيل تختلف بحسب العقار.</p>
+   </div>
+   <div class="lg:col-span-7 bg-white p-5 rounded-2xl border border-slate-200 grid sm:grid-cols-2 gap-4">
+    <label class="text-xs font-heading font-bold text-navy">سعر العقار (د.ت)<input id="c-price" type="number" value="350000" min="0" step="5000" class="fld mt-1" dir="ltr" /></label>
+    <label class="text-xs font-heading font-bold text-navy">التمويل الذاتي<select id="c-down" class="fld mt-1"><option value="20">20%</option><option value="30" selected>30%</option><option value="50">50%</option><option value="100">100% (نقداً)</option></select></label>
+    <label class="text-xs font-heading font-bold text-navy">المدة<select id="c-years" class="fld mt-1"><option>10</option><option selected>15</option><option>20</option><option>25</option></select></label>
+    <label class="text-xs font-heading font-bold text-navy">الفائدة السنوية (%)<input id="c-rate" type="number" value="8.5" min="0" step="0.1" class="fld mt-1" dir="ltr" /></label>
+    <div class="sm:col-span-2 grid grid-cols-3 gap-3 text-center pt-3 border-t border-slate-100" aria-live="polite">
+     <div class="bg-sand rounded-xl p-3"><span class="block text-[11px]">الدفعة الأولى</span><strong id="o-down" class="font-heading text-navy"></strong></div>
+     <div class="bg-navy rounded-xl p-3"><span class="block text-[11px] text-slate-300">القسط الشهري</span><strong id="o-month" class="font-heading text-gold"></strong></div>
+     <div class="bg-sand rounded-xl p-3"><span class="block text-[11px]">تسجيل ≈ 6%</span><strong id="o-fees" class="font-heading text-navy"></strong></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="process" class="py-16 sm:py-20 bg-sand">
+ <div class="max-w-5xl mx-auto px-4 sm:px-6">
+  <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-navy text-center mb-10">كيف تتم الصفقة</h2>
+  <ol class="grid sm:grid-cols-2 gap-5">
+   <li class="bg-white rounded-2xl p-6 border border-slate-200"><strong class="font-heading text-navy">1. نسمع طلبك</strong><p class="text-sm mt-1">نوع العقار والميزانية والمنطقة.</p></li>
+   <li class="bg-white rounded-2xl p-6 border border-slate-200"><strong class="font-heading text-navy">2. نعرض ما يناسبك</strong><p class="text-sm mt-1">معاينة حضورية أو بالفيديو للمقيمين بالخارج.</p></li>
+   <li class="bg-white rounded-2xl p-6 border border-slate-200"><strong class="font-heading text-navy">3. نتحقق قانونياً</strong><p class="text-sm mt-1">شهادة الملكية والرهون والعقل قبل أي دفعة.</p></li>
+   <li class="bg-white rounded-2xl p-6 border border-slate-200"><strong class="font-heading text-navy">4. نرافقك حتى العقد</strong><p class="text-sm mt-1">تنسيق مع عدل الإشهاد ومتابعة التسجيل.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="contact" class="py-16 sm:py-20 bg-white">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-start">
+  <div class="lg:col-span-5 space-y-5">
+   <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-navy">احجز معاينة أو استشارة</h2>
+   <p>أخبرنا بما تبحث عنه ونرد عليك بعروض مناسبة.</p>
+   <a id="side-wa" href="#" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-sand p-4 rounded-2xl border border-slate-200"><i class="fa-brands fa-whatsapp text-2xl text-emerald-700"></i><span><span class="block text-xs">واتساب</span><strong dir="ltr" class="font-heading text-navy">+216 97 568 283</strong></span></a>
+   <a href="mailto:belhadj.executive.office@gmail.com" class="flex items-center gap-4 bg-sand p-4 rounded-2xl border border-slate-200"><i class="fa-solid fa-envelope text-xl text-navy"></i><span class="overflow-hidden"><span class="block text-xs">البريد</span><strong dir="ltr" class="font-heading text-sm text-navy block truncate">belhadj.executive.office@gmail.com</strong></span></a>
+   <p class="text-sm"><i class="fa-solid fa-location-dot text-gold-dark ml-1"></i> المنستير، الساحل التونسي</p>
+  </div>
+  <div class="lg:col-span-7 bg-sand rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-luxury">
+   <div id="status" role="status" aria-live="polite" class="hidden mb-5 rounded-2xl p-4 text-sm"></div>
+   <form id="form" novalidate class="space-y-4">
+    <div class="grid sm:grid-cols-2 gap-4">
+     <div><label for="f-name" class="block font-heading font-bold text-sm text-navy mb-1">الاسم الكامل *</label><input id="f-name" class="fld" autocomplete="name" /><p class="err hidden" id="e-name"></p></div>
+     <div><label for="f-phone" class="block font-heading font-bold text-sm text-navy mb-1">الهاتف / واتساب *</label><input id="f-phone" type="tel" dir="ltr" class="fld text-right" autocomplete="tel" placeholder="97568283 أو 21697568283+" /><p class="err hidden" id="e-phone"></p></div>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-4">
+     <div><label for="f-type" class="block font-heading font-bold text-sm text-navy mb-1">نوع الطلب *</label><select id="f-type" class="fld"><option value="">اختر</option><option>شراء شقة</option><option>شراء فيلا</option><option>شراء أرض</option><option>مكتب أو محل</option><option>استشارة أو تسيير أملاك</option></select><p class="err hidden" id="e-type"></p></div>
+     <div><label for="f-area" class="block font-heading font-bold text-sm text-navy mb-1">المنطقة *</label><select id="f-area" class="fld"><option value="">اختر</option><option>المنستير: المارينا ووسط المدينة</option><option>المنستير: حي العمران</option><option>سقانص والمنطقة السياحية</option><option>طريق خنيس والقطب الجامعي</option><option>سوسة / القنطاوي</option><option>المهدية</option></select><p class="err hidden" id="e-area"></p></div>
+    </div>
+    <div><label for="f-msg" class="block font-heading font-bold text-sm text-navy mb-1">التفاصيل *</label><textarea id="f-msg" rows="4" class="fld" placeholder="العقار المطلوب، الميزانية بالدينار، وقت المعاينة..."></textarea><p class="err hidden" id="e-msg"></p></div>
+    <button type="submit" class="w-full bg-navy hover:bg-navy-light text-white font-heading font-extrabold py-4 rounded-xl flex items-center justify-center gap-2"><i class="fa-solid fa-paper-plane text-gold"></i><span id="send-label">أرسل الطلب</span></button>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="bg-navy-dark text-slate-300 py-10 text-sm">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between gap-3">
+  <p>© <span id="yr"></span> المنستير العقارية (Belhadj Real Estate). جميع الحقوق محفوظة.</p>
+  <p>الإثنين – السبت: 08:30 – 18:30</p>
+ </div>
+</footer>
+
+<a id="float-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="pulse fixed bottom-5 left-5 z-40 w-14 h-14 rounded-full bg-emerald-700 text-white flex items-center justify-center text-3xl"><i class="fa-brands fa-whatsapp"></i></a>
+
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" class="hidden fixed inset-0 z-50 items-start sm:items-center justify-center bg-navy-dark/80 p-4 overflow-y-auto">
+ <div class="bg-white rounded-3xl max-w-xl w-full my-6 shadow-2xl overflow-hidden">
+  <div id="m-band" class="relative bg-navy text-gold h-32 flex items-center justify-center text-5xl">
+   <i id="m-ic" class="fa-solid fa-building" aria-hidden="true"></i>
+   <button id="m-close" type="button" aria-label="إغلاق النافذة" class="absolute top-4 left-4 w-10 h-10 rounded-full bg-white text-navy flex items-center justify-center text-lg"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div id="m-media" class="hidden"></div>
+  <div class="p-6 sm:p-8">
+   <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-1 mb-1">
+    <h3 id="m-title" class="font-heading font-extrabold text-xl text-navy"></h3>
+    <span id="m-price" class="font-heading font-black text-lg text-gold-dark shrink-0"></span>
+   </div>
+   <p id="m-loc" class="text-sm font-semibold mb-4"></p>
+   <p id="m-desc" class="text-sm leading-relaxed mb-5"></p>
+   <ul id="m-list" class="grid sm:grid-cols-2 gap-2 bg-sand border border-slate-200 rounded-2xl p-4 text-sm mb-4"></ul>
+   <p class="text-xs mb-5">الأسعار والمواصفات قابلة للتحديث. تأكد منها معنا قبل أي التزام.</p>
+   <div class="flex flex-col sm:flex-row gap-3">
+    <button id="m-ask" type="button" class="flex-1 bg-gold hover:bg-gold-light text-navy font-heading font-extrabold py-3 rounded-xl">اطلب معاينة</button>
+    <a id="m-wa" target="_blank" rel="noopener noreferrer" href="#" class="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white font-heading font-bold py-3 rounded-xl flex items-center justify-center gap-2"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+    <button id="m-copy" type="button" class="bg-sand hover:bg-slate-200 border border-slate-300 text-navy font-heading font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2"><i class="fa-solid fa-share-nodes text-gold-dark"></i><span id="m-copy-l" aria-live="polite">نسخ للمشاركة</span></button>
+   </div>
+  </div>
+ </div>
+</div>
+
+<script>
+/* ===== الإعدادات ===== */
+const CFG={WA:'21697568283',
+ FORM_ENDPOINT:'',   // ضع هنا رابط Formspree/Web3Forms لاستقبال الطلبات في بريدك، أو اتركه فارغاً للإرسال عبر واتساب
+ RATE:8.5,FEES:0.06};
+
+/* ===== البيانات: عدّلها بعروضك الحقيقية (لا صور بعيدة: أضف حقل img عند توفر صورك) ===== */
+const L=[
+{id:1,t:'apartment',ic:'fa-building',n:'شقة بأرضية رخامية وتراس',loc:'الموقع عند الاستفسار',a:'',q:'شراء شقة',pl:'اتصل للسعر',sp:['أرضية رخامية','مطبخ مفتوح على الصالة','حمام بدش زجاجي','دولاب حائطي','تراس']},
+{id:2,t:'apartment',ic:'fa-building',n:'شقة بطابع مغربي وسقف مزخرف',loc:'الموقع عند الاستفسار',a:'',q:'شراء شقة',pl:'اتصل للسعر',sp:['سقف جبس مزخرف','أرضية سيراميك','مطبخ مفتوح','صالة واسعة']},
+{id:3,t:'apartment',ic:'fa-building',n:'شقة عصرية بديكور خشبي',loc:'الموقع عند الاستفسار',a:'',q:'شراء شقة',pl:'اتصل للسعر',sp:['ديكور خشبي','أرضية رخامية','تكييف','إضاءة مخفية']},
+{id:4,t:'commercial',ic:'fa-briefcase',n:'مكتب إداري مجهز',loc:'الموقع عند الاستفسار',a:'',q:'مكتب أو محل',pl:'اتصل للسعر',sp:['استقبال وغرف مكاتب','تكييف','إضاءة سقفية','قارئ بصمة عند المدخل']},
+{id:5,t:'apartment',ic:'fa-building',n:'شقة جديدة بعمارة «رياض»',loc:'الموقع عند الاستفسار',a:'',q:'شراء شقة',pl:'اتصل للسعر',sp:['عمارة حديثة بشرفات زجاجية','مطبخ مجهز بإضاءة LED','أرضية سيراميك لامعة','حمام عصري بمرآة مضيئة']},
+{id:7,t:'service',ic:'fa-handshake',n:'بيع وشراء العقارات',loc:'المنستير والساحل',a:'المنستير: المارينا ووسط المدينة',q:'شراء شقة',pl:'عمولة معلنة مسبقاً',sp:['تقييم السوق','معاينات','تفاوض','مرافقة حتى التسليم']},
+{id:8,t:'service',ic:'fa-scale-balanced',n:'التحقق القانوني من الرسم العقاري',loc:'المنستير وسوسة والمهدية',a:'المنستير: المارينا ووسط المدينة',q:'استشارة أو تسيير أملاك',pl:'استشارة أولية مجانية',sp:['شهادة الملكية','الرهون والعقل','التنسيق مع عدل الإشهاد','متابعة التسجيل']},
+{id:9,t:'service',ic:'fa-key',n:'تسيير الأملاك للمقيمين بالخارج',loc:'الساحل التونسي',a:'المنستير: المارينا ووسط المدينة',q:'استشارة أو تسيير أملاك',pl:'باقات حسب الحاجة',sp:['تقارير مصورة','إدارة الكراء','المعاليم والفواتير','الصيانة']}
+];
+const TABS=[['all','الكل'],['apartment','شقق'],['villa','فيلات'],['land','أراضٍ واستثمار'],['commercial','مكاتب ومحلات'],['service','خدمات']];
+const $=id=>document.getElementById(id);
+const nf=n=>Math.round(n).toLocaleString('en-US')+' د.ت';
+const wa=t=>`https://wa.me/${CFG.WA}?text=${encodeURIComponent(t)}`;
+let flt='all';
+
+/* ===== العروض ===== */
+$('tabs').innerHTML=TABS.map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}" class="tab font-heading font-bold text-sm px-5 py-2.5 rounded-xl border"></button>`).join('');
+document.querySelectorAll('.tab').forEach((b,i)=>b.textContent=TABS[i][1]);
+function paintTabs(){document.querySelectorAll('.tab').forEach(b=>{const on=b.dataset.k===flt;b.setAttribute('aria-pressed',on);b.className='tab font-heading font-bold text-sm px-5 py-2.5 rounded-xl border '+(on?'bg-navy text-white border-navy':'bg-white text-navy border-slate-200 hover:bg-slate-100')})}
+function render(){
+ const q=$('q').value.trim().toLowerCase(),s=$('sort').value;
+ let r=L.filter(x=>(flt==='all'||x.t===flt)&&(!q||(x.n+x.loc+x.sp.join(' ')).toLowerCase().includes(q)));
+ if(s!=='d')r.sort((a,b)=>(a.p==null)-(b.p==null)||(s==='a'?a.p-b.p:b.p-a.p));
+ $('counter').textContent=r.length?`${r.length} من ${L.length} عرضاً وخدمة`:'لا توجد نتائج. جرّب كلمة أخرى أو اختر «الكل».';
+ $('grid').innerHTML=r.map(x=>`
+ <article class="card-in bg-white rounded-3xl border border-slate-200 shadow-luxury flex flex-col overflow-hidden">
+  ${(MEDIA[x.id]&&MEDIA[x.id].m&&MEDIA[x.id].m[0])?`<img src="${MEDIA[x.id].m[0]}" alt="${x.n}" loading="lazy" class="h-48 w-full object-cover" />`:`<div class="bg-navy text-gold h-24 flex items-center justify-center text-4xl"><i class="fa-solid ${x.ic}" aria-hidden="true"></i></div>`}
+  <div class="p-6 flex flex-col flex-1">
+   <p class="text-xs font-bold text-gold-dark mb-1"><i class="fa-solid fa-location-dot ml-1"></i>${x.loc}</p>
+   <h3 class="font-heading font-extrabold text-lg text-navy mb-3">${x.n}</h3>
+   <ul class="flex flex-wrap gap-2 mb-5">${x.sp.map(i=>`<li class="text-xs bg-sand border border-slate-200 rounded-full px-3 py-1">${i}</li>`).join('')}</ul>
+   <p class="font-heading font-black text-xl text-navy mt-auto mb-4">${x.p?nf(x.p):x.pl}</p>
+   <div class="flex gap-2">
+    <button type="button" data-more="${x.id}" class="flex-1 bg-white border border-navy text-navy hover:bg-sand font-heading font-bold text-sm py-3 rounded-xl">التفاصيل</button>
+    <button type="button" data-ask="${x.id}" class="flex-1 bg-navy hover:bg-navy-light text-white font-heading font-bold text-sm py-3 rounded-xl">اطلب معاينة</button>
+    <a target="_blank" rel="noopener noreferrer" aria-label="استفسار عبر واتساب عن ${x.n}" href="${wa('مرحباً، أستفسر عن: '+x.n+' - '+x.loc)}" class="bg-emerald-700 hover:bg-emerald-800 text-white px-4 rounded-xl flex items-center"><i class="fa-brands fa-whatsapp text-lg"></i></a>
+   </div>
+  </div>
+ </article>`).join('');
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){flt=b.dataset.k;paintTabs();render()}});
+/* ===== الوسائط: ضع صورك وفيديوهاتك الحقيقية هنا =====
+   مثال لعقار رقم 1 (ضع الملفات في مجلدي images و videos بجانب الصفحة):
+   1:{m:['images/p1-1.jpg','images/p1-2.jpg','images/p1-3.jpg'], v:'videos/p1.mp4', poster:'images/p1-1.jpg'}
+   بدون وسائط تظهر البطاقة بأيقونة. */
+const MEDIA={
+1:{m:['images/a1.jpg','images/a2.jpg','images/a3.jpg','images/a4.jpg','images/a5.jpg','images/a6.jpg','images/a7.jpg']},
+2:{m:['images/b1.jpg']},
+3:{m:['images/c1.jpg']},
+4:{m:['images/d1.jpg','images/d2.jpg']},
+5:{m:['images/e5.jpg','images/e1.jpg','images/e2.jpg','images/e3.jpg','images/e4.jpg']}
+};
+const D={
+1:'شقة بأرضية رخامية وصالة مفتوحة على مطبخ بكونتوار، وحمام ببلور مزخرف، ودولاب خشبي مدمج، وتراس بإطلالة على أشجار النخيل. المساحة والطابق والسعر تُؤكَّد عند التواصل.',
+2:'شقة بسقف جبس مزخرف وجدران بزخرفة ذهبية وأرضية سيراميك، وصالة ممتدة تنفتح على مطبخ بكونتوار. المساحة والطابق والسعر تُؤكَّد عند التواصل.',
+3:'شقة بديكور خشبي وفاصل مفتوح بين الصالة وركن الأكل، وأرضية رخامية وتكييف وإضاءة مخفية. المساحة والطابق والسعر تُؤكَّد عند التواصل.',
+4:'مكتب بقاعة استقبال وغرف مكاتب مكيّفة وإضاءة سقفية، وقارئ بصمة عند المدخل. المساحة والموقع والسعر أو الكراء تُؤكَّد عند التواصل.',
+5:'شقة في عمارة جديدة تحمل اسم «رياض» بشرفات بحواجز زجاجية. مطبخ بواجهات لامعة وإضاءة LED تحت الخزائن، وأرضية سيراميك لامعة، وحمام بمرآة مضيئة. المساحة والطابق والسعر تُؤكَّد عند التواصل.',
+7:'نرافق البائع والمشتري من التقييم الواقعي للعقار والمعاينات إلى توقيع العقد وتسليم المفاتيح.',
+8:'نفحص شهادة الملكية والرهون والعقل، ونتابع الإجراءات مع عدل الإشهاد وإدارة الملكية العقارية قبل أي دفعة.',
+9:'نسيّر شقتك أو فيلتك طوال السنة: كراء وصيانة ومعاليم وتقارير مصورة، دون أن تسافر.'
+};
+let lastFocus=null,cur=null;
+const md=$('modal');
+function ask(x){$('f-type').value=x.q;$('f-area').value=x.a;$('f-msg').value=`أرغب في معاينة: ${x.n} (${x.loc}) - ${x.p?nf(x.p):x.pl}`;
+ $('contact').scrollIntoView({behavior:'smooth'});setTimeout(()=>$('f-name').focus(),600)}
+function openM(id){
+ cur=L.find(i=>i.id==id);lastFocus=document.activeElement;
+ $('m-ic').className='fa-solid '+cur.ic;$('m-title').textContent=cur.n;$('m-price').textContent=cur.p?nf(cur.p):cur.pl;
+ $('m-loc').textContent=cur.loc+' • الساحل التونسي';$('m-desc').textContent=D[cur.id]||'';
+ $('m-list').innerHTML=cur.sp.map(i=>`<li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-700 mt-1 text-xs" aria-hidden="true"></i><span>${i}</span></li>`).join('');
+ $('m-wa').href=wa(`مرحباً، أرغب في الاستفسار وحجز معاينة بخصوص: ${cur.n} - ${cur.loc} (${cur.p?nf(cur.p):cur.pl})`);
+ const M=MEDIA[cur.id]||{},hasM=(M.m&&M.m.length)||M.v;
+ $('m-band').classList.toggle('h-32',!hasM);$('m-band').classList.toggle('h-14',!!hasM);$('m-ic').classList.toggle('hidden',!!hasM);
+ $('m-media').classList.toggle('hidden',!hasM);
+ $('m-media').innerHTML=hasM?
+  ((M.m&&M.m.length)?`<img id="m-main" src="${M.m[0]}" alt="${cur.n}" class="w-full h-60 sm:h-72 object-cover" />`:'')+
+  ((M.m&&M.m.length>1)?`<div class="flex gap-2 p-3 overflow-x-auto">${M.m.map((s,i)=>`<button type="button" data-th="${s}" aria-label="عرض الصورة ${i+1}" class="shrink-0"><img src="${s}" alt="" loading="lazy" class="w-16 h-12 object-cover rounded-lg border border-slate-200" /></button>`).join('')}</div>`:'')+
+  (M.v?`<video controls playsinline preload="metadata" ${M.poster?`poster="${M.poster}"`:''} class="w-full bg-black max-h-80"><source src="${M.v}" type="video/mp4" /></video>`:''):'';
+ $('m-copy-l').textContent='نسخ للمشاركة';
+ md.classList.replace('hidden','flex');document.body.style.overflow='hidden';$('m-close').focus();
+}
+function closeM(){const v=md.querySelector('video');if(v)v.pause();md.classList.replace('flex','hidden');document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+$('m-close').addEventListener('click',closeM);
+$('m-media').addEventListener('click',e=>{const b=e.target.closest('[data-th]');if(b)$('m-main').src=b.dataset.th});
+md.addEventListener('click',e=>{if(e.target===md)closeM()});
+$('m-ask').addEventListener('click',()=>{const x=cur;closeM();ask(x)});
+$('m-copy').addEventListener('click',async()=>{
+ const t=`المنستير العقارية (Belhadj Real Estate)\n${cur.n}\nالموقع: ${cur.loc}\nالسعر: ${cur.p?nf(cur.p):cur.pl}\nواتساب: +216 97 568 283\n${location.href.split('#')[0]}`;
+ let ok=false;
+ try{await navigator.clipboard.writeText(t);ok=true}catch{
+  const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+  try{ok=document.execCommand('copy')}catch{}a.remove()}
+ $('m-copy-l').textContent=ok?'تم النسخ':'تعذّر النسخ';
+ setTimeout(()=>$('m-copy-l').textContent='نسخ للمشاركة',2200);
+});
+document.addEventListener('keydown',e=>{
+ if(md.classList.contains('hidden'))return;
+ if(e.key==='Escape'){closeM();return}
+ if(e.key==='Tab'){const f=[...md.querySelectorAll('button,a[href]')].filter(el=>el.offsetParent);
+  const a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+  else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+$('grid').addEventListener('click',e=>{
+ const a=e.target.closest('[data-ask]'),m=e.target.closest('[data-more]');
+ if(a)ask(L.find(i=>i.id==a.dataset.ask));
+ if(m)openM(m.dataset.more);
+});
+$('q').addEventListener('input',render);$('sort').addEventListener('change',render);
+paintTabs();render();
+
+/* ===== الحاسبة ===== */
+function calc(){
+ const p=Math.max(0,+$('c-price').value||0),d=Math.round(p*(+$('c-down').value)/100),P=p-d,
+  i=(Math.max(0,+$('c-rate').value||0))/1200,n=(+$('c-years').value)*12;
+ const m=P<=0?0:(i===0?P/n:P*i/(1-Math.pow(1+i,-n)));
+ $('o-down').textContent=nf(d);$('o-month').textContent=m?nf(m)+' / شهر':'نقداً';$('o-fees').textContent=nf(p*CFG.FEES);
+}
+['c-price','c-down','c-years','c-rate'].forEach(id=>$(id).addEventListener('input',calc));calc();
+
+/* ===== القائمة ===== */
+const mb=$('menu-btn'),dr=$('drawer');
+function menu(o){dr.classList.toggle('hidden',!o);mb.setAttribute('aria-expanded',o);mb.innerHTML=`<i class="fa-solid ${o?'fa-xmark':'fa-bars'} text-xl"></i>`}
+mb.addEventListener('click',()=>menu(dr.classList.contains('hidden')));
+document.querySelectorAll('.dl').forEach(a=>a.addEventListener('click',()=>menu(false)));
+
+/* ===== النموذج ===== */
+const F=['name','phone','type','area','msg'];
+const MSG={name:'أدخل الاسم الكامل (3 أحرف على الأقل).',phone:'أدخل رقماً صحيحاً من 8 أرقام على الأقل.',type:'اختر نوع الطلب.',area:'اختر المنطقة.',msg:'اكتب تفاصيل طلبك (10 أحرف على الأقل).'};
+function validate(){
+ const v={};F.forEach(k=>v[k]=$('f-'+k).value.trim());
+ const bad={name:v.name.length<3,phone:!/^\d{8,}$/.test(v.phone.replace(/[\s\-+()]/g,'')),type:!v.type,area:!v.area,msg:v.msg.length<10};
+ let ok=true,first=null;
+ F.forEach(k=>{const e=$('e-'+k),f=$('f-'+k);f.classList.toggle('bad',bad[k]);f.setAttribute('aria-invalid',bad[k]);e.classList.toggle('hidden',!bad[k]);e.textContent=bad[k]?MSG[k]:'';if(bad[k]){ok=false;first=first||f}});
+ if(first)first.focus();
+ return ok?v:null;
+}
+function show(kind,html){const s=$('status');s.className='mb-5 rounded-2xl p-4 text-sm '+(kind==='ok'?'bg-emerald-50 border border-emerald-300 text-emerald-950':'bg-amber-50 border border-amber-300 text-amber-950');s.innerHTML=html;s.scrollIntoView({behavior:'smooth',block:'center'})}
+$('form').addEventListener('submit',async e=>{
+ e.preventDefault();const v=validate();if(!v)return;
+ const text=`مرحباً المنستير العقارية، أرغب في حجز استشارة / معاينة:\n• الاسم: ${v.name}\n• الهاتف: ${v.phone}\n• نوع الطلب: ${v.type}\n• المنطقة: ${v.area}\n• التفاصيل: ${v.msg}`;
+ const link=wa(text),btn=e.submitter;
+ const viaWA=()=>{show('warn',`لم يصلنا طلبك بعد. أرسل الرسالة الجاهزة في واتساب لإتمامه: <a class="underline font-bold" target="_blank" rel="noopener noreferrer" href="${link}">افتح واتساب</a>`);window.open(link,'_blank','noopener,noreferrer')};
+ if(!CFG.FORM_ENDPOINT){viaWA();return}
+ btn.disabled=true;$('send-label').textContent='جارٍ الإرسال...';
+ try{
+  const r=await fetch(CFG.FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(v)});
+  if(!r.ok)throw 0;
+  show('ok','وصلنا طلبك وسنتواصل معك قريباً على الرقم '+v.phone+'.');$('form').reset();
+ }catch{show('warn',`تعذّر الإرسال. أرسل طلبك عبر واتساب: <a class="underline font-bold" target="_blank" rel="noopener noreferrer" href="${link}">افتح واتساب</a>`)}
+ finally{btn.disabled=false;$('send-label').textContent='أرسل الطلب'}
+});
+
+['nav-wa','side-wa','float-wa'].forEach(id=>$(id).href=wa('مرحباً المنستير العقارية، أرغب في الاستفسار عن العروض العقارية.'));
+$('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
